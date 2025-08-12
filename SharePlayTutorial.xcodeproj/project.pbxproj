@@ -138,6 +138,7 @@
 				11914B482E479EF50094BFA8 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
+				11914B362E479EF40094BFA8 /* SharePlayTutorial */,
 				11914B492E479EF50094BFA8 /* SharePlayTutorialTests */,
 			);
 			name = SharePlayTutorialTests;
@@ -234,6 +235,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SharePlayTutorial/SharePlayTutorial.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 6U8MW2V2T5;
@@ -262,6 +264,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SharePlayTutorial/SharePlayTutorial.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 6U8MW2V2T5;

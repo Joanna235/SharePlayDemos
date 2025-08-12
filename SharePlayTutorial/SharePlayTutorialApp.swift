@@ -5,14 +5,18 @@
 //  Created by Joanna  Lin  on 2025-08-09.
 //
 
+
+
 import SwiftUI
+import RealityKitContent
 
 @main
-struct SharePlayTutorialApp: App {
+struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: ContentViewModel())
         }
-        .windowStyle(.volumetric)
+        .windowStyle(.volumetric) // visionOS
     }
 }
+
